@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>América Máquinas Pesadas</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(90deg, #009739, #002776);
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+header p{
+    font-size:14px;
+}
+
+/* MENU */
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    background:#002776;
+}
+
+nav a{
+    color:white;
+    padding:12px 18px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#009739;
+}
+
+/* HERO */
+.hero{
+    background:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover no-repeat;
+    height:300px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    background:rgba(0,0,0,0.6);
+    padding:20px;
+    border-radius:10px;
+}
+
+/* CONTAINER */
+.container{
+    padding:20px;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:10px 0;
+    color:#002776;
+}
+
+/* SOBRE */
+.sobre{
+    margin-top:30px;
+}
+
+/* CONTATO */
+.contato{
+    margin-top:30px;
+}
+
+.contato button{
+    background:#009739;
+    color:white;
+    border:none;
+    padding:12px;
+    width:100%;
+    border-radius:8px;
+    font-size:16px;
+}
+
+/* FOOTER */
+footer{
+    background:#002776;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+/* RESPONSIVO */
+@media(max-width:600px){
+    header h1{
+        font-size:22px;
+    }
+
+    .hero{
+        height:200px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>América Máquinas Pesadas</h1>
+    <p>Especialistas em Terraplanagem, Escavação e Grandes Obras</p>
+</header>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#">Serviços</a>
+    <a href="#">Sobre</a>
+    <a href="#">Contato</a>
+</nav>
+
+<section class="hero">
+    <h2>Construindo o Brasil com força e tecnologia 🇧🇷</h2>
+</section>
+
+<div class="container">
+
+    <h2>🚜 Nossos Serviços</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1581090700227-1e8dbaaf1d9f">
+            <h3>Terraplanagem</h3>
+            <p>Execução completa de nivelamento de terrenos, preparação de solo e compactação com equipamentos modernos.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1590608897129-79da98d15969">
+            <h3>Escavação</h3>
+            <p>Escavações profundas e rasas para obras civis, fundações e infraestrutura.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+            <h3>Construção de Represas</h3>
+            <p>Projetos completos para retenção de água, barragens e reservatórios com segurança.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5">
+            <h3>Cava e Mineração</h3>
+            <p>Atuação em abertura de cavas, extração de materiais e movimentação de grandes volumes.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1581091012184-5c2c38a6fdf6">
+            <h3>Locação de Máquinas</h3>
+            <p>Aluguel de escavadeiras, retroescavadeiras, tratores e caminhões com operador.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+            <h3>Obras de Infraestrutura</h3>
+            <p>Execução de estradas, loteamentos e grandes projetos de engenharia.</p>
+        </div>
+
+    </div>
+
+    <div class="sobre">
+        <h2>🏗 Sobre a Empresa</h2>
+        <p>
+        A América Máquinas Pesadas é referência no Brasil em serviços de terraplanagem, escavação e construção pesada.
+        Atuamos com equipamentos modernos e uma equipe altamente qualificada, garantindo eficiência, segurança e qualidade
+        em todas as etapas da obra.
+        </p>
+    </div>
+
+    <div class="contato">
+        <h2>📞 Contato</h2>
+        <p>Email: contato@americamaquinas.com</p>
+        <p>Telefone: (62) 99999-9999</p>
+        <br>
+        <button onclick="alert('Entraremos em contato!')">Solicitar Orçamento</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 América Máquinas Pesadas - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
